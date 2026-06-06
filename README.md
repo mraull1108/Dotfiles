@@ -1,4 +1,4 @@
-# dotfiles
+# Dotfiles
 
 My personal Linux desktop configuration — an [Omarchy](https://omarchy.org)-based
 Arch setup running **Hyprland** on Wayland, tuned to balance work, gaming,
